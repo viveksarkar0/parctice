@@ -1,0 +1,9 @@
+# Ignore compiled files
+*.class
+*.jar
+
+# Ignore logs and temporary files
+/logs/
+/temp/
+config.bat
+node_modules
